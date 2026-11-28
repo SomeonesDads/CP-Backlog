@@ -18,7 +18,7 @@ void _debug(const char* names, T&& value, Args&&... args) {
 #define mod 1000000007
 
 void solve() {
-    int n; cin >> n; cout << (n<=2 && n%2 ? "NO" : "YES");
+    int n; cin >> n; cout << (n<=2 || n%2 ? "NO" : "YES");
 }
 
 int main() {

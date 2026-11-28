@@ -18,13 +18,22 @@ void _debug(const char* names, T&& value, Args&&... args) {
 #define mod 1000000007
 
 void solve() {
-    
+    int n, k; cin >> n >> k;
+    vector<ll> a(n+1);REP(i, n) cin >> a[i+1];
+    ll score = 0;
+    int size = a.size();
+    while(k <= size || (size + 1 - k) <= size && (size + 1 - k) > 0){
+        ll el1 = a[k];
+        ll el2 = a[(size + 1 - k)]
+        score+= max()
+        size--;
+    }
 }
 
 int main() {
     // ios_base::sync_with_stdio(false);cin.tie(NULL);cout.tie(NULL);
     ll test = 1;
-    // cin >> test;
+    cin >> test;
     while(test--) {
         solve();
     }
